@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>乐器名片 | 西南少数民族乐器数据库</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="instruments-page">
+  <!-- 背景音乐 -->
+  <audio id="bgm" src="assets/bgm.mp3" loop preload="auto"></audio>
+  <button id="bgmToggle" class="bgm-toggle" aria-label="播放/暂停背景音乐">
+    <span class="bgm-icon bgm-icon-pause">
+      <span></span><span></span>
+    </span>
+    <span class="bgm-icon bgm-icon-play">
+      <svg viewBox="0 0 12 12" width="10" height="10"><path d="M3 1.5v9l7-4.5z" fill="currentColor"/></svg>
+    </span>
+  </button>
+
+  <button id="navToggle" class="nav-toggle" aria-label="菜单">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div id="navOverlay" class="nav-overlay">
+    <nav class="nav-menu">
+      <a href="resource.html">资源</a>
+      <a href="instruments.html">乐器名片</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+
+  <div class="instrument-top">
+    <div class="eyebrow">
+      <span class="eyebrow-dot"></span>
+      <span>乐器名片 · <span id="totalCount">0</span> 件</span>
+    </div>
+    <div class="search-box">
+      <input id="instrumentSearch" type="text" placeholder="检索图片中的民族、乐器名、类型、地点、时间……" autocomplete="off">
+      <button class="clear-btn" type="button" aria-label="清除">×</button>
+    </div>
+  </div>
+
+  <div id="resultPill" class="result-pill">
+    <button id="prevBtn" class="pill-arrow" aria-label="上一张">←</button>
+    <span id="wheelInfo" class="pill-text"></span>
+    <button id="nextBtn" class="pill-arrow" aria-label="下一张">→</button>
+  </div>
+
+  <div id="centerLabel" class="center-label">
+    <span class="center-label-bar"></span>
+    <span id="centerLabelText"></span>
+  </div>
+
+  <div id="wheel" class="wheel"></div>
+
+  <div id="lightbox" class="lightbox">
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <script src="js/bgm.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/color.js"></script>
+  <script src="js/instruments.js"></script>
+</body>
+</html>

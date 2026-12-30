@@ -1,0 +1,3514 @@
+{
+  "village": [
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "资木拉",
+      "date": "20130911"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "布姑",
+      "performer": "资木拉",
+      "date": "20130914"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "资木拉",
+      "date": "20140707"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "资木拉",
+      "date": "20140709"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "资木拉",
+      "date": "20140721"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴来村委会巴来下寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "包资、婆者",
+      "date": "20140724"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴来村委会巴来中寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "小布鲁木拉、雷升高",
+      "date": "20140728"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡司土村委会巴洒二队",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "李小何、资包",
+      "date": "20140729"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡司土村委会司土小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "包门、切木拉、大白腊先",
+      "date": "20140730"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴亚村委会巴坡村",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "布姑",
+      "performer": "车杰",
+      "date": "20140903"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡新司土村委会亚诺村",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "白腊车、杰布鲁周",
+      "date": "20140904"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡洛特村委会普米村",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "雷乔安",
+      "date": "20140904"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡洛特村委会普希村",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "阿发、沙车",
+      "date": "20140905"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡洛特村委会洛特大寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "罗沙白",
+      "date": "20140905"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡新司土村委会么卓村",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "大白腊切、大包车、周新荣",
+      "date": "20140906"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡新司土村委会司土新寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "周木拉、董春华",
+      "date": "20140906"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴亚村委会巴亚小寨",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯、布姑",
+      "performer": "资白、资切",
+      "date": "20140907"
+    },
+    {
+      "region": "云南省普洱市西盟县勐卡镇娜妥坝村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "拜、得",
+      "performer": "岩聪",
+      "date": "20160124"
+    },
+    {
+      "region": "云南省普洱市孟连县芒信镇芒卡傣族村忙蚌小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚灵咩",
+      "performer": "波岩胆",
+      "date": "20160126"
+    },
+    {
+      "region": "云南省西双版纳州景洪市嘎洒镇曼迈村委会曼乱点村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚咪、筚奴艾、乖",
+      "performer": "岩三",
+      "date": "20160129"
+    },
+    {
+      "region": "云南省西双版纳州勐海县勐混镇贺开村委会曼贺勐村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚",
+      "performer": "岩坎嫩、岩稍晚",
+      "date": "20160201"
+    },
+    {
+      "region": "云南省西双版纳州勐腊县勐捧镇曼种村委会回结村民小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "布朗族（克木人）",
+      "instrument": "筚不浪",
+      "performer": "波依凤",
+      "date": "20160203"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡巴卡村委会巴卡小寨",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "基诺族",
+      "instrument": "别别、别别绰列",
+      "performer": "资木拉",
+      "date": "20160205"
+    },
+    {
+      "region": "云南省临沧市耿马县孟定镇滚乃村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚朗叨",
+      "performer": "依板",
+      "date": "20160214"
+    },
+    {
+      "region": "云南省临沧市沧源县糯良乡糯良村委会",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "李三不勒",
+      "date": "20160216"
+    },
+    {
+      "region": "云南省临沧市沧源县糯良乡贺岭村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚耸",
+      "performer": "鲍艾块",
+      "date": "20160216"
+    },
+    {
+      "region": "云南省临沧市沧源县岩帅镇永冷村委会二组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚拉伦",
+      "performer": "李尼惹",
+      "date": "20160217"
+    },
+    {
+      "region": "云南省临沧市永德县永康镇宋归村委会蚕豆园组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "布朗族",
+      "instrument": "同格满",
+      "performer": "段秀兰、段秀英",
+      "date": "20160219"
+    },
+    {
+      "region": "云南省德宏州梁河县勐养镇帮盖村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚朗叨",
+      "performer": "冯绍兴",
+      "date": "20160221"
+    },
+    {
+      "region": "云南省德宏州梁河县勐养镇帮盖村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚朗叨",
+      "performer": "哏从国、李根会",
+      "date": "20160221"
+    },
+    {
+      "region": "云南省德宏州盈江县盏西镇合作村委会拉帕村民小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "喃喃",
+      "performer": "雷腊弄",
+      "date": "20160224"
+    },
+    {
+      "region": "云南省德宏州盈江县芒章乡璋刀村委会罗朗村民小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "筚总、阔哇、喃喃",
+      "performer": "尹约崩、尚木南",
+      "date": "20160224"
+    },
+    {
+      "region": "云南省西双版纳州景洪市嘎洒镇曼乱点村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "班啰",
+      "performer": "岩三",
+      "date": "20160403"
+    },
+    {
+      "region": "云南省德宏州梁河县勐养镇帮盖村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "傣族葫芦丝、筚朗叨",
+      "performer": "冯绍兴",
+      "date": "20160430"
+    },
+    {
+      "region": "云南省德宏州盈江县盏西镇合作村委会拉帕村民小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "喃喃",
+      "performer": "雷腊弄",
+      "date": "20160501"
+    },
+    {
+      "region": "云南省德宏州盈江县芒章乡璋刀村委会罗朗村民小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "筚总、阔哇、喃喃",
+      "performer": "尹约崩、尚木南",
+      "date": "20160501"
+    },
+    {
+      "region": "云南省楚雄州大姚县昙华乡昙华村委会松子园村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "双管哔噜",
+      "performer": "张德荣",
+      "date": "20160817"
+    },
+    {
+      "region": "云南省楚雄州大姚县三台乡米地拉么村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "双管哔噜",
+      "performer": "普国英、普顺清",
+      "date": "20160818"
+    },
+    {
+      "region": "云南省文山州西畴县鸡街乡曼龙村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族葫芦笙“波”",
+      "performer": "王友勇",
+      "date": "20170804"
+    },
+    {
+      "region": "云南省红河州金平县勐拉乡文革村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "苗族芦笙",
+      "performer": "熊龙里",
+      "date": "20170806"
+    },
+    {
+      "region": "云南省红河州金平县勐拉乡曼仗村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚得挂、筚各伊奥、筚阿劳",
+      "performer": "王正文",
+      "date": "20170807"
+    },
+    {
+      "region": "云南省红河州屏边县和平乡白沙村",
+      "type": "自由簧管气鸣乐器、单簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "苗族芦笙、仗",
+      "performer": "邹国强、邹加全",
+      "date": "20170808"
+    },
+    {
+      "region": "云南省红河州红河县阿扎河乡垤施村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "菲力、基菲力",
+      "performer": "王里亮",
+      "date": "20170811"
+    },
+    {
+      "region": "云南省普洱市江城县曲水乡怒那村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "木都",
+      "performer": "罗波折",
+      "date": "20170815"
+    },
+    {
+      "region": "云南省玉溪市元江县因远镇乌龙村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "以眼、必崩",
+      "performer": "宗福斗",
+      "date": "20170817"
+    },
+    {
+      "region": "云南省普洱市澜沧县木戛乡南六村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙",
+      "performer": "李扎思、李扎体",
+      "date": "20181119"
+    },
+    {
+      "region": "云南省普洱市西盟县勐卡镇娜妥坝村",
+      "type": "板面类弓擦弦鸣乐器、腔体类边棱音气鸣乐器、拨奏类体鸣乐器\n、哨咀类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "独弦胡、斯喽、口弦、佤笛",
+      "performer": "岩聪",
+      "date": "20181121"
+    },
+    {
+      "region": "云南省曲靖市师宗县龙庆乡黑尔村委会发蒙村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "虫壳巴乌",
+      "performer": "田林秀",
+      "date": "20200111"
+    },
+    {
+      "region": "广西百色市隆林县德峨镇八科村委会卡羊村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "杨宗良",
+      "date": "20200116"
+    },
+    {
+      "region": "贵州省黔西南州兴义市郑屯镇前丰村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "婚礼中的布依八音表演",
+      "performer": "布依八音",
+      "date": "20200118"
+    },
+    {
+      "region": "贵州省黔西南州兴义市则戎镇坪寨村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "勒尤",
+      "performer": "吴宣积",
+      "date": "20200119"
+    },
+    {
+      "region": "贵州省黔西南州兴仁市大山镇坪子上村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨忠华",
+      "date": "20200120"
+    },
+    {
+      "region": "云南省文山州富宁县田蓬镇打浪村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "嘎里",
+      "performer": "牌祖安",
+      "date": "20200730"
+    },
+    {
+      "region": "云南省文山州富宁县板仑乡龙洋村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "黄忠怀",
+      "date": "20200731"
+    },
+    {
+      "region": "广西百色市田东县作登乡新安村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "鲁比咧",
+      "performer": "甘益玖",
+      "date": "20200801"
+    },
+    {
+      "region": "广西崇左市龙州县金龙镇贵平村板烟屯",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "波咧",
+      "performer": "马贵益",
+      "date": "20200802"
+    },
+    {
+      "region": "广西百色市隆林县猪场乡烂木干村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨文天",
+      "date": "20200805"
+    },
+    {
+      "region": "广西百色市隆林县猪场乡猪场村半坡社",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨学文",
+      "date": "20200806"
+    },
+    {
+      "region": "广西桂林市龙胜县伟江乡里木村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "李荣炳",
+      "date": "20200811"
+    },
+    {
+      "region": "广西柳州市三江县独峒乡高定村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗笛",
+      "performer": "吴大伟",
+      "date": "20200812"
+    },
+    {
+      "region": "广西柳州市三江县林溪乡林溪村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "芦笙",
+      "performer": "杨平义",
+      "date": "20200813"
+    },
+    {
+      "region": "广西贺州市富川县葛坡镇老屋栎村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "芦笙",
+      "performer": "徐维生",
+      "date": "20200819"
+    },
+    {
+      "region": "广西贺州市富川县葛坡镇老屋栎村",
+      "type": "单簧管气鸣乐器、唇管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "苗族苗笛、竹号、牛角号",
+      "performer": "徐维生",
+      "date": "20200820"
+    },
+    {
+      "region": "广西柳州市融水县四荣乡荣塘村翁牛屯",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "梁耀东",
+      "date": "20200821"
+    },
+    {
+      "region": "广西河池市环江县驯乐乡山岗村比四屯",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "钱贵章",
+      "date": "20200823"
+    },
+    {
+      "region": "广西河池市南丹县里湖乡怀里村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "丢",
+      "performer": "黎明芳",
+      "date": "20200824"
+    },
+    {
+      "region": "广西防城港市防城区峒中镇大坑村那丽组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "喃哆喝",
+      "performer": "赵美仙",
+      "date": "20200826"
+    },
+    {
+      "region": "海南省保亭县什玲镇什磨村",
+      "type": "单簧管气鸣乐器、哨咀类边棱音气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "黎族",
+      "instrument": "利咧、灼巴、鼻箫",
+      "performer": "黄照安",
+      "date": "20200830"
+    },
+    {
+      "region": "广西崇左市龙州县金龙镇贵平村板烟屯",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "波咧",
+      "performer": "马贵益",
+      "date": "20200902"
+    },
+    {
+      "region": "云南省德宏州陇川县清平乡弄龙村",
+      "type": "吹口类边棱音气鸣乐器、单簧类簧管气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "吐良、胡哇、勒喃、筚总",
+      "performer": "丁麻胖",
+      "date": "20210117"
+    },
+    {
+      "region": "云南省德宏州陇川县清平乡弄龙村",
+      "type": "复合簧类簧管气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "洞巴、勒绒",
+      "performer": "丁麻胖",
+      "date": "20210118"
+    },
+    {
+      "region": "云南省德宏州陇川县陇把镇邦湾村",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "桑比",
+      "performer": "岳糯东、王润保",
+      "date": "20210119"
+    },
+    {
+      "region": "云南省德宏州盈江县新城乡黑山桥村",
+      "type": "拨奏类体鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "口弦",
+      "performer": "雷腊贵、石文育",
+      "date": "20210120"
+    },
+    {
+      "region": "云南省德宏州陇川县户撒乡下户昔村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "阿昌族",
+      "instrument": "三月箫",
+      "performer": "尹保员",
+      "date": "20210120"
+    },
+    {
+      "region": "云南省德宏州盈江县苏典乡腊马河村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "五箫（葫芦笙）",
+      "performer": "早富义",
+      "date": "20210122"
+    },
+    {
+      "region": "云南省怒江州福贡县鹿马登乡鹿马登村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "笛哩突",
+      "performer": "车四恒",
+      "date": "20210124"
+    },
+    {
+      "region": "云南省丽江市永胜县六德乡庄上村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族（他留人）",
+      "instrument": "葫芦笙",
+      "performer": "王伟龙",
+      "date": "20210126"
+    },
+    {
+      "region": "云南省丽江市宁蒗县拉伯乡拉伯村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "摩梭人",
+      "instrument": "葫芦笙",
+      "performer": "杨成勇",
+      "date": "20210201"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺乡巴卡村巴卡小寨",
+      "type": "哨咀类边棱音气鸣乐器、单簧管气鸣乐器",
+      "ethnicity": "基诺族",
+      "instrument": "比托、比托莫切、别别",
+      "performer": "资木拉",
+      "date": "20210218"
+    },
+    {
+      "region": "云南省普洱市澜沧县木戛乡南六村委会南嘎河村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙",
+      "performer": "李扎思、李扎主",
+      "date": "20210222"
+    },
+    {
+      "region": "云南省临沧市临翔区南美乡南华村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙",
+      "performer": "李文忠",
+      "date": "20210225"
+    },
+    {
+      "region": "云南省临沧市临翔区蚂蚁堆乡小水箐村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "拉祜族葫芦笙",
+      "performer": "李小林",
+      "date": "20210226"
+    },
+    {
+      "region": "云南省丽江市宁蒗县战河乡松树河村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "马布",
+      "performer": "卢学军",
+      "date": "20210718"
+    },
+    {
+      "region": "四川省凉山州盐源县泸沽湖镇多舍村",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "摩梭人",
+      "instrument": "区哩",
+      "performer": "喇翁基",
+      "date": "20210719"
+    },
+    {
+      "region": "四川省凉山州盐源县泸沽湖镇舍垮村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "刘安录、徐正安",
+      "date": "20210719"
+    },
+    {
+      "region": "四川省凉山州德昌县南山镇杉木沟村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "傈僳葫芦笙",
+      "performer": "张贵、张清明",
+      "date": "20210721"
+    },
+    {
+      "region": "四川省凉山州甘洛县新市坝镇甲古村",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "克些觉儿",
+      "performer": "曲莫五哥",
+      "date": "20210723"
+    },
+    {
+      "region": "四川省凉山州甘洛县里克乡巴拉村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "马布",
+      "performer": "吉克黑曲",
+      "date": "20210723"
+    },
+    {
+      "region": "四川省阿坝州松潘县小姓乡埃溪村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "羌族",
+      "instrument": "羌箫",
+      "performer": "李长兴",
+      "date": "20210727"
+    },
+    {
+      "region": "四川省宜宾市筠连县蒿坝镇水坪村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "韩德虎",
+      "date": "20210729"
+    },
+    {
+      "region": "重庆市綦江县赶水镇梅子村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "马帝庭",
+      "date": "20210801"
+    },
+    {
+      "region": "重庆市黔江区白土乡安堡村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "木唢呐",
+      "performer": "田景培",
+      "date": "20210808"
+    },
+    {
+      "region": "贵州省黔东南州从江县高增乡民主村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗族芦笙笛",
+      "performer": "吴国光",
+      "date": "20210810"
+    },
+    {
+      "region": "贵州省黔东南州从江县贯洞镇今影村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "比响芦笙",
+      "performer": "梁标俊",
+      "date": "20210811"
+    },
+    {
+      "region": "贵州省黔东南州从江县贯洞镇今影村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "芦笙",
+      "performer": "梁本先、梁本成",
+      "date": "20210812"
+    },
+    {
+      "region": "贵州省黔东南州黎平县地坪镇滚大村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "汪台江",
+      "date": "20210813"
+    },
+    {
+      "region": "贵州省黔东南州黎平县龙额镇美更村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗笛",
+      "performer": "杨红新",
+      "date": "20210814"
+    },
+    {
+      "region": "贵州省黔东南州雷山县丹江镇水电村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "莫健华",
+      "date": "20210815"
+    },
+    {
+      "region": "贵州省黔南州龙里县羊场镇甲晃村摆哈组",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "潘应周",
+      "date": "20210820"
+    },
+    {
+      "region": "贵州省黔东南州台江县方召乡反排村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "高排芦笙、大芒筒",
+      "performer": "唐师成",
+      "date": "20210821"
+    },
+    {
+      "region": "贵州省黔东南州凯里市舟溪镇新光村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "潘秋穆",
+      "date": "20210823"
+    },
+    {
+      "region": "贵州省安顺市关岭县永宁镇白岩村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "李正权、李奇波",
+      "date": "20210824"
+    },
+    {
+      "region": "湖南省湘西州保靖县大妥乡夜咱村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "向丁洪、彭华铧",
+      "date": "20220120"
+    },
+    {
+      "region": "湖南省湘西州吉首市矮板村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "竹唢呐",
+      "performer": "麻付保",
+      "date": "20220122"
+    },
+    {
+      "region": "湖南省湘西州凤凰县禾库镇柳薄村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "该喽",
+      "performer": "石胜忠",
+      "date": "20220123"
+    },
+    {
+      "region": "云南省大理州巍山县庙街镇大麻秸房村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "唢呐",
+      "performer": "字庭留、字四刘",
+      "date": "20220208"
+    },
+    {
+      "region": "云南省大理州巍山县五印乡白池村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "茶玉堂",
+      "date": "20220209"
+    },
+    {
+      "region": "云南省大理州南涧县碧溪乡中华村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "茶文义",
+      "date": "20220210"
+    },
+    {
+      "region": "云南省大理州南涧县宝华镇叶家村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "小闷笛",
+      "performer": "叶春龙",
+      "date": "20220211"
+    },
+    {
+      "region": "云南省大理州南涧县乐秋乡五里窝村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "杖扎",
+      "performer": "宋如亮",
+      "date": "20220213"
+    },
+    {
+      "region": "云南省大理州南涧县无量山乡上雀田村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "王兴学",
+      "date": "20220213"
+    },
+    {
+      "region": "云南省大理州巍山县大仓镇小三家村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "闭万清",
+      "date": "20220215"
+    },
+    {
+      "region": "云南省大理州鹤庆县六合乡五星村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "彝族（白衣人）",
+      "instrument": "唢呐",
+      "performer": "罗金宝",
+      "date": "20220218"
+    },
+    {
+      "region": "贵州省六盘水市钟山区保华镇奢旮村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "王国志",
+      "date": "20220709"
+    },
+    {
+      "region": "贵州省六盘水市六枝特区落别布依族彝族乡板照村",
+      "type": "复合簧类簧管气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "10件布依族乐器",
+      "performer": "伍荣林",
+      "date": "20220710"
+    },
+    {
+      "region": "贵州省六盘水市六枝特区月亮河乡陇脚村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "唢呐",
+      "performer": "韦如潮",
+      "date": "20220711"
+    },
+    {
+      "region": "贵州省六盘水市六枝特区梭戛乡高兴村",
+      "type": "边棱音管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "三眼箫、夜箫",
+      "performer": "熊天琨",
+      "date": "20220712"
+    },
+    {
+      "region": "贵州省安顺市贵安新区马场镇场边村关口旧寨",
+      "type": "边棱音管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "五眼箫",
+      "performer": "张尚勇",
+      "date": "20220713"
+    },
+    {
+      "region": "贵州省黔南州长顺县广顺镇下勐冲村",
+      "type": "吹口类边棱音气鸣乐器、复合簧类簧管气鸣乐器、唇管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "箫筒、姊妹箫、土号",
+      "performer": "姜天玉",
+      "date": "20220713"
+    },
+    {
+      "region": "贵州省黔南州都匀市坝古镇坝固村",
+      "type": "自由簧管气鸣乐器、击奏膜鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙、芒筒、芒筒鼓",
+      "performer": "龙明祥",
+      "date": "20220714"
+    },
+    {
+      "region": "贵州省黔东南州凯里市舟溪镇新光村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "潘秋穆",
+      "date": "20220716"
+    },
+    {
+      "region": "贵州省黔东南州黄平县黄飘乡哈龙马鞍山村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "革家人",
+      "instrument": "革家芦笙",
+      "performer": "罗朝斌",
+      "date": "20220719"
+    },
+    {
+      "region": "贵州省黔东南州雷山县方祥乡平祥村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "高排芦笙",
+      "performer": "吴通光、吴辉、吴毅",
+      "date": "20220720"
+    },
+    {
+      "region": "贵州省黔东南州雷山县大塘镇掌批村",
+      "type": "自由簧管气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "竹笋壳叶芦笙、夜箫",
+      "performer": "白跃华",
+      "date": "20220722"
+    },
+    {
+      "region": "贵州省黔东南州榕江县平江镇高鸟村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "竹笋壳叶芦笙",
+      "performer": "张仁贵、张仁群",
+      "date": "20220724"
+    },
+    {
+      "region": "贵州省黔东南州雷山县桃江乡岩寨村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "余应发",
+      "date": "20220725"
+    },
+    {
+      "region": "四川省泸州市叙永县合乐乡兴复村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "西部芦笙",
+      "performer": "黄雪正、马西明",
+      "date": "20220728"
+    },
+    {
+      "region": "贵州省毕节市纳雍县龙场镇大营村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "西部芦笙",
+      "performer": "罗永争、罗飞云",
+      "date": "20220729"
+    },
+    {
+      "region": "云南省昭通市彝良县洛旺乡怀来村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "陶贵才、陶登会",
+      "date": "20220731"
+    },
+    {
+      "region": "贵州省毕节市七星关区大屯彝族乡高坡村下寨",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "木唢呐",
+      "performer": "陈年品、陈年洪",
+      "date": "20220801"
+    },
+    {
+      "region": "云南省昭通市镇雄县雨河镇龙井村",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐",
+      "performer": "熊宗富",
+      "date": "20220802"
+    },
+    {
+      "region": "云南省昭通市镇雄县罗坎镇发达村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "唢呐、民歌",
+      "performer": "杨光柏、杨光林、杨明雄",
+      "date": "20220803"
+    },
+    {
+      "region": "四川省凉山州越西县大花镇瑞元村",
+      "type": "吹口类边棱音气鸣乐器、自由簧管气鸣乐器、板面类手拨弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "克些觉儿、葫芦笙、月琴",
+      "performer": "达足石布",
+      "date": "20220810"
+    },
+    {
+      "region": "四川省凉山州甘洛县里克乡巴拉村",
+      "type": "单簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "马布、克些觉儿",
+      "performer": "吉克黑曲",
+      "date": "20220811"
+    },
+    {
+      "region": "云南省楚雄州永仁县宜就镇阿朵所村",
+      "type": "单簧管气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "哔噜、嘀哩、葫芦笙",
+      "performer": "李徐发",
+      "date": "20220813"
+    },
+    {
+      "region": "云南省楚雄州永仁县莲池乡莲池村",
+      "type": "吹口类边棱音气鸣乐器、自由簧管气鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "五眼箫、葫芦笙、口弦",
+      "performer": "李林全",
+      "date": "20220813"
+    },
+    {
+      "region": "云南省楚雄州永仁县永定镇小哨村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "殷兆文",
+      "date": "20220814"
+    },
+    {
+      "region": "云南省楚雄州大姚县昙华乡昙华村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "哔噜、双管哔噜",
+      "performer": "张德荣",
+      "date": "20220815"
+    },
+    {
+      "region": "云南省楚雄州大姚县三台乡米地拉么村",
+      "type": "单簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "双管哔噜、匹哩",
+      "performer": "普顺清、李辉",
+      "date": "20220816"
+    },
+    {
+      "region": "云南省楚雄州姚安县官屯乡马游村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙、莫勒",
+      "performer": "郭自林",
+      "date": "20220817"
+    },
+    {
+      "region": "云南省楚雄州南华县一街乡平掌村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "小闷笛、嘀哩",
+      "performer": "鲁廷德",
+      "date": "20220818"
+    },
+    {
+      "region": "云南省红河州红河县阿扎河乡垤施村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "菲力、基菲力",
+      "performer": "李家宝",
+      "date": "20230129"
+    },
+    {
+      "region": "云南省红河州红河县阿扎河乡垤施村",
+      "type": "",
+      "ethnicity": "彝族",
+      "instrument": "垤施村歌舞乐",
+      "performer": "张正国婚礼",
+      "date": "20230130"
+    },
+    {
+      "region": "云南省红河州红河县阿扎河乡垤施村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "菲力、基菲力",
+      "performer": "王里亮",
+      "date": "20230131"
+    },
+    {
+      "region": "云南省红河州绿春县戈奎镇下子雄村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "美八",
+      "performer": "杨们保、朱处农、李拉规",
+      "date": "20230202"
+    },
+    {
+      "region": "云南省普洱市镇沅县按板镇罗家村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "杨文聪",
+      "date": "20230204"
+    },
+    {
+      "region": "云南省普洱市宁洱县德安乡兰庆村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "彝族葫芦笙",
+      "performer": "刀志德",
+      "date": "20230208"
+    },
+    {
+      "region": "云南省普洱市宁洱县黎明乡窑房村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "嘀噜、双管滴噜",
+      "performer": "陈兴华",
+      "date": "20230209"
+    },
+    {
+      "region": "云南省普洱市西盟县勐卡镇娜妥坝村",
+      "type": "哨咀类边棱音气鸣乐器、腔体类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "佤笛、口弦、斯喽",
+      "performer": "岩聪",
+      "date": "20230211"
+    },
+    {
+      "region": "云南省临沧市沧源县勐角乡翁丁村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "肖尼块",
+      "date": "20230213"
+    },
+    {
+      "region": "云南省临沧市沧源县糯良乡贺岭村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "鲍艾块",
+      "date": "20230214"
+    },
+    {
+      "region": "云南省临沧市沧源县糯良乡怕秋村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "卫尼啊",
+      "date": "20230215"
+    },
+    {
+      "region": "云南省临沧市沧源县糯良乡翁不老村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "卫艾改、李华明",
+      "date": "20230215"
+    },
+    {
+      "region": "云南省临沧市沧源县勐来乡班列村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "田尼到、尹三木包",
+      "date": "20230216"
+    },
+    {
+      "region": "云南省临沧市沧源县单甲乡嘎多村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "肖尼布勒",
+      "date": "20230216"
+    },
+    {
+      "region": "云南省临沧市沧源县勐董镇永冷村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚欧",
+      "performer": "李尼惹",
+      "date": "20230217"
+    },
+    {
+      "region": "云南省迪庆州维西县白济汛乡统维村",
+      "type": "板面类弓擦弦鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "吉资",
+      "performer": "余新光",
+      "date": "20230712"
+    },
+    {
+      "region": "云南省迪庆州香格里拉市三坝乡恩土湾村",
+      "type": "击奏膜鸣乐器",
+      "ethnicity": "纳西族",
+      "instrument": "各民族鼓",
+      "performer": "和桂全",
+      "date": "20230716"
+    },
+    {
+      "region": "四川省甘孜州得荣县徐龙乡徐堆村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "扎西邓珠、饶吉",
+      "date": "20230721"
+    },
+    {
+      "region": "西藏日喀则市拉孜县芒普乡乃村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "扎木聂",
+      "performer": "宁珠",
+      "date": "20230801"
+    },
+    {
+      "region": "西藏日喀则市江孜县龙马乡加热村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "扎木聂",
+      "performer": "久米",
+      "date": "20230805"
+    },
+    {
+      "region": "西藏昌都市芒康县纳西乡上盐井村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "次仁顿珠",
+      "date": "20230811"
+    },
+    {
+      "region": "云南省昆明市禄劝县皎平渡镇杉乐村",
+      "type": "自由簧管气鸣乐器、拨奏类体鸣乐器、单簧类簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "葫芦笙、口弦、嘀噜",
+      "performer": "张明学、郎新学、张顺英",
+      "date": "20230821"
+    },
+    {
+      "region": "云南省文山州文山市追栗街镇大兴寨村",
+      "type": "腔体吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "土洞箫（滴劳龙）",
+      "performer": "李汉明",
+      "date": "20230823"
+    },
+    {
+      "region": "云南省怒江州福贡县鹿马登乡娃吐娃村",
+      "type": "哨咀类边棱音气鸣乐器、板面类手拨弦鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "迪利吐、其奔",
+      "performer": "迪妹夺",
+      "date": "20231109"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山乡巴卡村巴卡小寨",
+      "type": "单簧类簧管气鸣乐器、吹口类边棱音气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "基诺族",
+      "instrument": "别别绰列、别别、腰遮、比处、比托莫切",
+      "performer": "资木拉、杨德红",
+      "date": "20240107"
+    },
+    {
+      "region": "云南省西双版纳州勐海县勐混镇曼打火村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚、筚姑",
+      "performer": "岩香",
+      "date": "20240109"
+    },
+    {
+      "region": "云南省西双版纳州勐腊县勐捧镇温泉新寨",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "插管期哩",
+      "performer": "门结",
+      "date": "20240111"
+    },
+    {
+      "region": "云南省西双版纳州景洪市勐龙镇叭尖大寨",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "插管期哩、竖吹期哩",
+      "performer": "科捌",
+      "date": "20240113"
+    },
+    {
+      "region": "缅甸第二特区佤邦栋玛区曼惹乡二村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "小三弦",
+      "performer": "肖门革",
+      "date": "20240114"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县新地方街道三组",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "肖尼门",
+      "date": "20240114"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县新地方街道一组",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "肖三刷",
+      "date": "20240114"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县新地方街道四组",
+      "type": "膜面类手拨弦鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "小三弦、竹笛",
+      "performer": "鲍三布勒",
+      "date": "20240115"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县新地方街道一组",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "拉祜族葫芦笙",
+      "performer": "肖三刷",
+      "date": "20240115"
+    },
+    {
+      "region": "云南省普洱市孟连县芒信镇芒信村回俄小组",
+      "type": "板面类弓擦弦鸣乐器、单簧类簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "玎、多洛、筚",
+      "performer": "波安相",
+      "date": "20240115"
+    },
+    {
+      "region": "云南省普洱市孟连县娜允镇允山村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙",
+      "performer": "扎拉",
+      "date": "20240116"
+    },
+    {
+      "region": "云南省普洱市孟连县芒信镇芒卡村芒蚌小组",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚休、筚伍",
+      "performer": "波岩胆",
+      "date": "20240116"
+    },
+    {
+      "region": "云南省普洱市孟连县芒信镇海东村芒旧新寨",
+      "type": "哨咀类边棱音气鸣乐器、吹口类边棱音气鸣乐器、",
+      "ethnicity": "哈尼族（阿卡人）",
+      "instrument": "竖吹期哩、多呵、坎基",
+      "performer": "李克",
+      "date": "20240117"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县公明山区得内村",
+      "type": "膜面类手拨弦鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "小三弦、 箫",
+      "performer": "肖尼来",
+      "date": "20240117"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县公明山区腊惹乡永靠村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "葫芦笙",
+      "performer": "鲍三木布勒",
+      "date": "20240117"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县公明山区勒惹乡帕过村",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "竹笛",
+      "performer": "李岩果",
+      "date": "20240118"
+    },
+    {
+      "region": "云南省普洱市澜沧县木嘎乡南六村南嘎河",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙、列嘎都",
+      "performer": "李扎思",
+      "date": "20240118"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县栋玛区到绍乡三村",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "箫",
+      "performer": "鲍杉改",
+      "date": "20240212"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县栋玛区到绍乡三村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "小三弦",
+      "performer": "李尼响",
+      "date": "20240212"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县栋玛区到绍乡三村",
+      "type": "单簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚欧、箫",
+      "performer": "伞块",
+      "date": "20240212"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县栋玛区到绍乡三村",
+      "type": "板面类弓擦弦鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "二胡",
+      "performer": "魏艾改",
+      "date": "20240212"
+    },
+    {
+      "region": "云南省昆明市禄劝县屏山乡咪哒拉村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "唢呐乐",
+      "performer": "毕正权",
+      "date": "20240302"
+    },
+    {
+      "region": "云南省红河州石屏县哨冲镇龙黑村",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "彝族（花腰人）",
+      "instrument": "四弦",
+      "performer": "罗智保",
+      "date": "20240314"
+    },
+    {
+      "region": "新疆阿勒泰市哈巴河县铁热克提乡白哈巴村喀纳斯景区那仁牧场",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "蒙古族（图瓦人）",
+      "instrument": "楚吾尔",
+      "performer": "图瓦人聚会",
+      "date": "20240720"
+    },
+    {
+      "region": "云南省迪庆州德钦县云岭乡查里通村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "白扭",
+      "date": "20240725"
+    },
+    {
+      "region": "河南省洛阳市老城区邙山镇沟上村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "笙",
+      "performer": "毛智元",
+      "date": "20240730"
+    },
+    {
+      "region": "河南省洛阳市伊川县吕店镇清泉寺村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "李现有",
+      "date": "20240731"
+    },
+    {
+      "region": "河南省焦作市马村区安阳城乡韩王村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "刘元明",
+      "date": "20240804"
+    },
+    {
+      "region": "河南省开封市尉氏县蔡庄镇香王村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "第25届制香祖师黄龙诞辰祭拜大典",
+      "date": "20240806"
+    },
+    {
+      "region": "河南省开封市通许县长智镇武寨东方社区",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "武华铭",
+      "date": "20240806"
+    },
+    {
+      "region": "河南省商丘市睢阳区新城办事处武宅社区",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "李振海、李敏",
+      "date": "20240807"
+    },
+    {
+      "region": "山东省菏泽市东明县沙窝镇杨桥村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "邢建鲁",
+      "date": "20240809"
+    },
+    {
+      "region": "山东省菏泽市单县张集镇刘新庄村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "笙",
+      "performer": "杨华",
+      "date": "20240810"
+    },
+    {
+      "region": "山东省济宁市泗水县泉林镇泉林村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "赵龙",
+      "date": "20240811"
+    },
+    {
+      "region": "山东省济宁市嘉祥县疃里镇后贾村",
+      "type": "自由簧管气鸣乐器、击奏膜鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "鼓吹乐",
+      "performer": "杨玉贺",
+      "date": "20240812"
+    },
+    {
+      "region": "山东省聊城市临清市戴湾镇大屯村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "赵连文",
+      "date": "20240813"
+    },
+    {
+      "region": "山东省聊城市莘县十八里铺镇杨河口村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "杨新华",
+      "date": "20240814"
+    },
+    {
+      "region": "山东省聊城市阳谷县郭屯镇邓楼村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "张西民",
+      "date": "20240814"
+    },
+    {
+      "region": "山东省德州市夏津县北城街道苦水马庄村",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "霍文文",
+      "date": "20240815"
+    },
+    {
+      "region": "西藏林芝市察隅县竹瓦根镇目若村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "白马群培",
+      "date": "20241003"
+    },
+    {
+      "region": "西藏林芝市察隅县察瓦龙乡左布村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "次成江措",
+      "date": "20241003"
+    },
+    {
+      "region": "云南省昆明市官渡区子君村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明",
+      "date": "20241019"
+    },
+    {
+      "region": "云南省迪庆州德钦县云岭乡查里通村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "次仁都吉",
+      "date": "20241026"
+    },
+    {
+      "region": "云南省昆明市禄劝县翠华镇大松园村大垭口村组",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "张光兴",
+      "date": "20241106"
+    },
+    {
+      "region": "云南省楚雄州武定县插甸镇长岭岗村长岭文化队",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "张建国",
+      "date": "20241107"
+    },
+    {
+      "region": "云南省玉溪市新平县新化乡七多克村",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "四弦、三弦",
+      "performer": "龙正荣",
+      "date": "20241114"
+    },
+    {
+      "region": "云南省玉溪市新平县扬武镇大开门村",
+      "type": "复合簧类簧管气鸣乐器、自由簧管气鸣乐器、击奏膜鸣乐器、互击体鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族唢呐、大号、鼓、镲、铓",
+      "performer": "黄学才（鼓吹乐班）",
+      "date": "20241114"
+    },
+    {
+      "region": "云南省玉溪市新平县建兴乡马鹿新寨",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "李绍清",
+      "date": "20241116"
+    },
+    {
+      "region": "云南省玉溪市新平县建兴乡马鹿新寨",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "钟安六",
+      "date": "20241116"
+    },
+    {
+      "region": "云南省昆明市禄劝县嵘山村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明、张建祥、杨海明",
+      "date": "20241116"
+    },
+    {
+      "region": "云南省昆明市禄劝县嵘山村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "嵘山村婚礼",
+      "date": "20241117"
+    },
+    {
+      "region": "云南省昆明市官渡区子君村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "张建祥",
+      "date": "20250319"
+    },
+    {
+      "region": "云南省昆明市五华区班庄村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨海明（韩成明徒弟）",
+      "date": "20250320"
+    },
+    {
+      "region": "广西贺州市富川县朝东镇鹰咀岩村",
+      "type": "筒形击奏膜鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "长鼓",
+      "performer": "李兴富",
+      "date": "20250402"
+    },
+    {
+      "region": "广西贺州市富川县葛坡镇老屋栎村",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "瑶族八音等",
+      "performer": "徐维生（婚礼）",
+      "date": "20250403"
+    },
+    {
+      "region": "云南省昆明市官渡区宏仁新村增收食府",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "张建祥、韩成明",
+      "date": "20250426"
+    },
+    {
+      "region": "云南省昆明市盘龙区滇源街道三转弯村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明",
+      "date": "20250626"
+    },
+    {
+      "region": "云南省普洱市西盟佤族自治县中课乡窝龙村",
+      "type": "弦鸣乐器（费斗类颈杆型横置式弓弦擦奏乐器）",
+      "ethnicity": "佤族",
+      "instrument": "独弦琴",
+      "performer": "尼短",
+      "date": "20250627"
+    },
+    {
+      "region": "云南省普洱市西盟佤族自治县马散村",
+      "type": "弦鸣乐器（费斗类颈杆型横置式弓弦擦奏乐器）",
+      "ethnicity": "佤族",
+      "instrument": "独弦琴",
+      "performer": "岩相太",
+      "date": "20250628"
+    },
+    {
+      "region": "广西壮族自治区防城港市东兴市江平镇万尾村",
+      "type": "弦鸣乐器（齐特类板箱型平卧式弹拨乐器）",
+      "ethnicity": "京族",
+      "instrument": "独弦琴",
+      "performer": "时茂繁（制琴师）、韦庆炳（演奏师）",
+      "date": "20250701"
+    },
+    {
+      "region": "贵州省黔南州荔波县瑶麓乡瑶麓村",
+      "type": "弦鸣乐器（费斗类颈杆型竖置式弓弦擦奏乐器）",
+      "ethnicity": "瑶族（青瑶支系）",
+      "instrument": "独弦胡",
+      "performer": "韦土水",
+      "date": "20250703"
+    },
+    {
+      "region": "云南省昆明市盘龙区滇源街道三转弯村杨柳塘斗牛场",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明、张建祥、杨海明",
+      "date": "20250807"
+    },
+    {
+      "region": "四川省宜宾市珙县玉和苗族乡凤凰村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "熊玉兵、熊玉军",
+      "date": "20250819"
+    },
+    {
+      "region": "云南省红河哈尼族彝族自治州绿春县戈奎镇下子雄村",
+      "type": "弦鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "小三弦",
+      "performer": "张保普",
+      "date": "20250829"
+    },
+    {
+      "region": "云南省玉溪市新平县垭差冲村",
+      "type": "复合簧类簧管气鸣乐器、自由簧管气鸣乐器、击奏膜鸣乐器、互击体鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族唢呐、大号、鼓、镲、铓",
+      "performer": "黄学才（鼓吹乐班）",
+      "date": "20251224"
+    },
+    {
+      "region": "云南省保山市昌宁县更戛乡上新寨村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "葫芦笙",
+      "performer": "罗玉成",
+      "date": "20260122"
+    },
+    {
+      "region": "云南省保山市昌宁县珠街乡谷满村",
+      "type": "自由簧管气鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "葫芦笙、口弦",
+      "performer": "谷盈峰",
+      "date": "20260123"
+    },
+    {
+      "region": "云南省德宏州芒市风平镇怕结村",
+      "type": "筒形击奏膜鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "象脚鼓舞",
+      "performer": "双三团",
+      "date": "20260125"
+    },
+    {
+      "region": "云南省德宏州瑞丽市勐秀镇南桑村",
+      "type": "板面类手拨弦鸣乐器，板面类手拍体鸣乐器",
+      "ethnicity": "德昂族",
+      "instrument": "顶尚",
+      "performer": "卖相占、毛砍三",
+      "date": "20260126"
+    },
+    {
+      "region": "云南省德宏州芒市大湾村委会广相村",
+      "type": "筒形击奏膜鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "象脚鼓",
+      "performer": "朗四",
+      "date": "20260126"
+    },
+    {
+      "region": "云南省德宏州陇川县清平乡弄龙村",
+      "type": "单簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "胡哇、勒喃、筚总、吐良",
+      "performer": "丁麻胖",
+      "date": "20260127"
+    },
+    {
+      "region": "云南省保山市龙陵县勐糯镇大寨村",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "马腿琴",
+      "performer": "赧文安",
+      "date": "20260128"
+    },
+    {
+      "region": "云南省保山市龙陵县平达乡黄连河村委会一把伞村",
+      "type": "手拨体鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "萨片麻姑、梯片麻姑",
+      "performer": "余宗富、余凤娣",
+      "date": "20260128"
+    },
+    {
+      "region": "云南省德宏州陇川县清平乡弄龙村",
+      "type": "哨咀类边棱音气鸣乐器、筒形击奏膜鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "勒绒、象脚鼓",
+      "performer": "丁麻胖、丁麻双",
+      "date": "20260129"
+    },
+    {
+      "region": "云南省德宏州芒市芒市镇丙茂村",
+      "type": "筒形击奏膜鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "象脚鼓",
+      "performer": "朗二团过",
+      "date": "20260130"
+    },
+    {
+      "region": "云南省保山市施甸县摆榔乡大中村",
+      "type": "自由簧管气鸣乐器、复合簧类簧管气鸣乐器、膜面类手拨弦鸣乐器",
+      "ethnicity": "布朗族",
+      "instrument": "葫芦笙、唢呐、三弦",
+      "performer": "安成华、李正元、李相阳",
+      "date": "20260131"
+    },
+    {
+      "region": "云南省保山市施甸县酒房乡梅子箐村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "布朗族",
+      "instrument": "三弦",
+      "performer": "苏开福",
+      "date": "20260201"
+    },
+    {
+      "region": "云南省保山市施甸县木老元乡下木老元村",
+      "type": "膜面类手拨弦鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "布朗族",
+      "instrument": "三弦、葫芦笙",
+      "performer": "李金开、、阿文军",
+      "date": "20260203"
+    },
+    {
+      "region": "云南省保山市施甸县木老元乡下哈寨村",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "布朗族",
+      "instrument": "三弦",
+      "performer": "阿仲彩",
+      "date": "20260203"
+    },
+    {
+      "region": "云南省临沧市永德县班卡乡新村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "布朗族葫芦笙",
+      "performer": "李新忠",
+      "date": "20260204"
+    },
+    {
+      "region": "云南省临沧市永德县乌木龙乡天生桥村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "彝族（俐侎人）",
+      "instrument": "葫芦笙舞",
+      "performer": "张金保",
+      "date": "20260205"
+    },
+    {
+      "region": "云南省临沧市永德县乌木龙乡木厂村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族（俐侎人）",
+      "instrument": "葫芦笙",
+      "performer": "罗小青",
+      "date": "20260205"
+    },
+    {
+      "region": "云南省临沧市耿马县勐撒镇丙令村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙舞",
+      "performer": "罗保良、李金有、李小合",
+      "date": "20260209"
+    },
+    {
+      "region": "云南省临沧市耿马县孟定镇滚乃村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "葫芦丝、筚三呼、筚苏泼、筚东里夭、筚东hiang",
+      "performer": "依板",
+      "date": "20260210"
+    },
+    {
+      "region": "云南省昭通市威信县三桃乡斑竹村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "李朝贵",
+      "date": "20260724"
+    },
+    {
+      "region": "贵州省黔东南州雷山县丹江镇水电村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "莫厌学",
+      "date": "20260730"
+    },
+    {
+      "region": "贵州省黔东南州雷山县丹江镇水电村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "莫厌学",
+      "date": "20260731"
+    },
+    {
+      "region": "贵州省黔东南州雷山县丹江镇水电村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "莫厌学",
+      "date": "20260801"
+    },
+    {
+      "region": "贵州省黔东南州雷山县南猛村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "余正江",
+      "date": "20260802"
+    },
+    {
+      "region": "贵州省黔南州都匀市归兰乡下乌约村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "水族",
+      "instrument": "低音竹笋壳叶芦笙",
+      "performer": "韦良高、韦忠海",
+      "date": "20260802"
+    },
+    {
+      "region": "贵州省黔南州三都县坝街乡羊瓮村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "水族",
+      "instrument": "芦笙",
+      "performer": "杨胜开",
+      "date": "20260803"
+    },
+    {
+      "region": "贵州省黔南州荔波县瑶麓乡瑶麓村",
+      "type": "板面类弓擦弦鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "独弦胡（青瑶）",
+      "performer": "韦土水",
+      "date": "20260804"
+    },
+    {
+      "region": "贵州省黔东南州黎平县茅贡乡已炭村",
+      "type": "板面类弓擦弦鸣乐器、板面类手拨弦鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "牛腿琴、侗琵琶",
+      "performer": "杨昌辉",
+      "date": "20260806"
+    },
+    {
+      "region": "贵州省黔东南州黎平县地坪镇滚大村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "比响芦笙",
+      "performer": "石得二",
+      "date": "20260808"
+    },
+    {
+      "region": "贵州省黔东南州黎平县龙额镇德过村",
+      "type": "哨咀类边棱音气鸣乐器、自由簧管气鸣乐器、板面类弓擦弦鸣乐器、板面类手拨弦鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗笛、芦笙、侗琵琶、牛腿琴、芒笙",
+      "performer": "潘永高",
+      "date": "20260809"
+    },
+    {
+      "region": "广西桂林市龙胜县乐江镇光明屯",
+      "type": "板面类弓擦弦鸣乐器、板面类手拨弦鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "牛腿琴、侗琵琶",
+      "performer": "吴炳兴、粟福东",
+      "date": "20260811"
+    },
+    {
+      "region": "广西柳州市三江县林溪镇冠洞村",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗琵琶",
+      "performer": "杨龚",
+      "date": "20260814"
+    },
+    {
+      "region": "广西柳州市融水县安太乡培秀村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "比响芦笙",
+      "performer": "比响芦笙大赛",
+      "date": "20260823"
+    },
+    {
+      "region": "四川省宜宾市珙县洛亥镇腊平村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "陶明汉",
+      "date": "20260823"
+    },
+    {
+      "region": "贵州省六盘水市六枝特区落别乡板照村",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "姊妹箫等",
+      "performer": "伍荣林",
+      "date": "20260824"
+    },
+    {
+      "region": "云南省文山州文山市攀枝花村、高末大寨",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "木叭啦",
+      "performer": "王云婉、陆清江",
+      "date": "20260827"
+    },
+    {
+      "region": "云南省文山州马关县夹寒箐镇水碓房村",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨文云",
+      "date": "20260828"
+    },
+    {
+      "region": "云南省昆明市石林县石林街道乐尔村",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "彝族（撒尼人）",
+      "instrument": "四弦",
+      "performer": "何春富",
+      "date": "20260830"
+    },
+    {
+      "region": "云南省昆明市石林县石林街道月湖村",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "彝族（撒尼人）",
+      "instrument": "四弦",
+      "performer": "普照光",
+      "date": "20260830"
+    }
+  ],
+  "township": [
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡基诺乡",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "资切、杰布鲁",
+      "date": "20130912"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山基诺族乡基诺乡",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "资切",
+      "date": "20140722"
+    },
+    {
+      "region": "云南省普洱市西盟县翁嘎科乡",
+      "type": "",
+      "ethnicity": "佤族",
+      "instrument": "舞蹈",
+      "performer": "",
+      "date": "20160123"
+    },
+    {
+      "region": "云南省普洱市孟连县娜允镇",
+      "type": "",
+      "ethnicity": "拉祜族",
+      "instrument": "笛子",
+      "performer": "",
+      "date": "20160125"
+    },
+    {
+      "region": "云南省普洱市孟连县芒信镇",
+      "type": "",
+      "ethnicity": "傣族",
+      "instrument": "筚灵咩",
+      "performer": "波岩胆",
+      "date": "20160126"
+    },
+    {
+      "region": "云南省西双版纳州景洪市嘎洒镇曼乱点村",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚姑、筚努艾、乖",
+      "performer": "岩三",
+      "date": "20160129"
+    },
+    {
+      "region": "云南省西双版纳州勐海县勐混镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "筚",
+      "performer": "岩坎嫩、岩稍晚",
+      "date": "20160201"
+    },
+    {
+      "region": "云南省西双版纳州勐腊县勐捧镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "布朗族（克木人）",
+      "instrument": "筚不浪",
+      "performer": "波依凤",
+      "date": "20160203"
+    },
+    {
+      "region": "云南省临沧市沧源县岩帅镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚拉伦",
+      "performer": "田开政",
+      "date": "20160216"
+    },
+    {
+      "region": "云南省临沧市沧源县岩帅镇",
+      "type": "单簧管气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "筚拉伦、葫芦笙",
+      "performer": "田开政",
+      "date": "20160217"
+    },
+    {
+      "region": "云南省德宏州芒市梁河县勐养镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "傣族筚朗叨",
+      "performer": "冯绍兴",
+      "date": "20160221"
+    },
+    {
+      "region": "云南省文山州丘北县新店乡",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "仗生、仗布莱",
+      "performer": "罗正昌、王天文",
+      "date": "20170802"
+    },
+    {
+      "region": "云南省曲靖市罗平县板桥镇",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "布依族姊妹箫",
+      "performer": "谭良举",
+      "date": "20200113"
+    },
+    {
+      "region": "贵州省黔西南州册亨县巧马镇",
+      "type": "",
+      "ethnicity": "布依族",
+      "instrument": "布依八音乐器",
+      "performer": "罗继祥、韦启华",
+      "date": "20200114"
+    },
+    {
+      "region": "贵州省黔西南州册亨县冗渡镇",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "勒浪",
+      "performer": "王定权",
+      "date": "20200115"
+    },
+    {
+      "region": "贵州省黔西南州册亨县冗渡镇",
+      "type": "哨咀类边棱音气鸣乐器、复合簧类簧管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "芒脑、勒浪",
+      "performer": "韦正华",
+      "date": "20200116"
+    },
+    {
+      "region": "云南省怒江州泸水市六库镇",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "怒族",
+      "instrument": "独独丽、同心笛",
+      "performer": "格弟荣",
+      "date": "20210123"
+    },
+    {
+      "region": "四川省阿坝州茂县凤仪镇非遗中心",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "羌族",
+      "instrument": "羌笛",
+      "performer": "何王金",
+      "date": "20210726"
+    },
+    {
+      "region": "贵州省黔东南州凯里市三棵树镇",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "潘伯峰",
+      "date": "20210822"
+    },
+    {
+      "region": "湖南省湘西州龙山县靛房镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "严三秀",
+      "date": "20220115"
+    },
+    {
+      "region": "湖南省湘西州龙山县靛房镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "严三秀",
+      "date": "20220116"
+    },
+    {
+      "region": "湖南省湘西州龙山县靛房镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "严三秀",
+      "date": "20220117"
+    },
+    {
+      "region": "湖南省湘西州龙山县靛房镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "严三秀",
+      "date": "20220118"
+    },
+    {
+      "region": "云南省大理州南涧县无量山乡",
+      "type": "",
+      "ethnicity": "汉族",
+      "instrument": "彝族大筒",
+      "performer": "张彩",
+      "date": "20220212"
+    },
+    {
+      "region": "云南省红河州绿春县牛孔镇",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "列万",
+      "performer": "李常收",
+      "date": "20230201"
+    },
+    {
+      "region": "云南省普洱市景谷县永平镇",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "刀学清",
+      "date": "20230206"
+    },
+    {
+      "region": "云南省普洱市景谷县凤山镇",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "王应发、谢文华",
+      "date": "20230207"
+    },
+    {
+      "region": "云南省普洱市镇沅县古城乡",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "唢呐",
+      "performer": "郑学勇",
+      "date": "20230219"
+    },
+    {
+      "region": "辽宁省大连市庄河市长岭镇",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "王太武、闫德芳",
+      "date": "20230428"
+    },
+    {
+      "region": "辽宁省大连市庄河市大郑镇",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "王太武",
+      "date": "20230429"
+    },
+    {
+      "region": "辽宁省大连市瓦房店市赵屯乡",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "宋喜平、金丰茂",
+      "date": "20230430"
+    },
+    {
+      "region": "辽宁省大连市瓦房店市复州城镇",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "王忠国",
+      "date": "20230502"
+    },
+    {
+      "region": "云南省迪庆州维西县巴迪乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "旺加",
+      "date": "20230712"
+    },
+    {
+      "region": "云南省迪庆州香格里拉市虎跳峡镇",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "葫芦笙",
+      "performer": "李尧、蜂学良、李学翰",
+      "date": "20230713"
+    },
+    {
+      "region": "西藏日喀则市拉孜县热萨乡",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "扎木聂",
+      "performer": "顿加",
+      "date": "20230731"
+    },
+    {
+      "region": "云南省迪庆州德钦县佛山乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "格玛取茸",
+      "date": "20230909"
+    },
+    {
+      "region": "云南省迪庆州德钦县佛山乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "格茸",
+      "date": "20230916"
+    },
+    {
+      "region": "云南省西双版纳州景洪市基诺山乡",
+      "type": "体鸣乐器（类板体打击乐器）",
+      "ethnicity": "基诺族",
+      "instrument": "七柯",
+      "performer": "杰布鲁",
+      "date": "20240108"
+    },
+    {
+      "region": "云南省红河州石屏县龙武镇",
+      "type": "",
+      "ethnicity": "彝族",
+      "instrument": "花腰彝族民歌",
+      "performer": "余莲英",
+      "date": "20240324"
+    },
+    {
+      "region": "云南省丽江市玉龙纳西族自治县石鼓镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "和立元",
+      "date": "20240712"
+    },
+    {
+      "region": "云南省丽江市玉龙纳西族自治县塔城镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "和自昌",
+      "date": "20240714"
+    },
+    {
+      "region": "云南省丽江市玉龙纳西族自治县黎明傈僳族乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "黄登辉",
+      "date": "20240715"
+    },
+    {
+      "region": "云南省迪庆州霞若傈僳族乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "王志才",
+      "date": "20240716"
+    },
+    {
+      "region": "云南省迪庆州德钦县拖顶傈僳族乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "扎西江初",
+      "date": "20240717"
+    },
+    {
+      "region": "云南省迪庆州德钦县云岭乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "杜吉次里",
+      "date": "20240719"
+    },
+    {
+      "region": "四川省甘孜州得荣县茨巫乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "邓珠次仁",
+      "date": "20240721"
+    },
+    {
+      "region": "云南省迪庆州德钦县奔子栏镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "阿瓦",
+      "date": "20240726"
+    },
+    {
+      "region": "四川省甘孜州巴塘县夏邛镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "扎西邓珠",
+      "date": "20240728"
+    },
+    {
+      "region": "河南省郑州市新密市超化镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "笙",
+      "performer": "王国卿",
+      "date": "20240729"
+    },
+    {
+      "region": "四川省甘孜州巴塘县夏邛镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "高绒",
+      "date": "20240730"
+    },
+    {
+      "region": "四川省甘孜州巴塘县夏邛镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "格桑甲措",
+      "date": "20240730"
+    },
+    {
+      "region": "山东省济宁市嘉祥县黄核镇",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "鼓吹乐",
+      "performer": "赵善喜",
+      "date": "20240812"
+    },
+    {
+      "region": "西藏昌都市芒康县徐中乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "晋美",
+      "date": "20241009"
+    },
+    {
+      "region": "西藏昌都市芒康县盐井乡",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "次仁旺堆",
+      "date": "20241010"
+    },
+    {
+      "region": "云南省迪庆州德钦县升平镇",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "徐光平（鲁茸此里）",
+      "date": "20241017"
+    },
+    {
+      "region": "云南省玉溪市新平县扬武镇",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "四弦、牛角胡、三弦",
+      "performer": "张正昌",
+      "date": "20241115"
+    },
+    {
+      "region": "四川省达州市大竹县月华乡",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "汉族竹唢呐",
+      "performer": "胡知全",
+      "date": "20250719"
+    },
+    {
+      "region": "四川省阿坝藏族羌族自治州茂县凤仪镇",
+      "type": "单簧管气鸣乐器、击奏膜鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "羌族",
+      "instrument": "羌笛、羊皮鼓、口弦",
+      "performer": "赵昆、杨八零",
+      "date": "20250815"
+    },
+    {
+      "region": "云南省红河哈尼族彝族自治州红河县大羊街乡",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "哈尼族（奕车人）",
+      "instrument": "小三弦",
+      "performer": "陈海秋",
+      "date": "20250827"
+    },
+    {
+      "region": "云南省昆明市富民县散旦镇宝石洞风景区",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明、张建祥、杨海明",
+      "date": "20251002"
+    },
+    {
+      "region": "云南省保山市施甸县水长乡",
+      "type": "膜面类手拨弦鸣乐器、板面类弓擦弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "布朗族三弦、布朗族牛腿琴",
+      "performer": "杨品玉",
+      "date": "20260124"
+    },
+    {
+      "region": "云南省临沧市临翔区南美乡",
+      "type": "拨奏类体鸣乐器、自由簧管气鸣乐器、板面类弓擦弦鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "口弦、葫芦笙、牛腿琴",
+      "performer": "李文美、李娜娣、罗有先、罗大中",
+      "date": "20260206"
+    },
+    {
+      "region": "云南省临沧市临翔区青华乡",
+      "type": "筒形击奏膜鸣乐器",
+      "ethnicity": "傣族",
+      "instrument": "象脚鼓",
+      "performer": "俸花",
+      "date": "20260207"
+    },
+    {
+      "region": "贵州省黔东南州凯里市周溪镇",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "潘秋穆",
+      "date": "20260729"
+    },
+    {
+      "region": "贵州省黔南州荔波县玉屏镇",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "笔管",
+      "performer": "覃树炳",
+      "date": "20260805"
+    },
+    {
+      "region": "贵州省黔东南州黎平县肇兴镇",
+      "type": "板面类手拨弦鸣乐器、板面类弓擦弦鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗琵琶、牛腿琴",
+      "performer": "陆东辉",
+      "date": "20260807"
+    },
+    {
+      "region": "广西贺州市富川县朝东镇",
+      "type": "拨奏类体鸣乐器、单簧管气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "土家族口弦、布依族笔管、傈僳族八管葫芦笙",
+      "performer": "徐维生",
+      "date": "20260815"
+    },
+    {
+      "region": "广西贺州市富川县朝东镇",
+      "type": "板面类击奏弦鸣乐器、唇管气鸣乐器",
+      "ethnicity": "瑶族",
+      "instrument": "瑶族丢、瑶族竹筒琴、苗族土号",
+      "performer": "徐维生",
+      "date": "20260816"
+    },
+    {
+      "region": "海南省五指山市水满乡",
+      "type": "吹口类边棱音气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "黎族",
+      "instrument": "黎族鼻箫、灼巴",
+      "performer": "王大山、王英梅、王兴林、王进明",
+      "date": "20260818"
+    },
+    {
+      "region": "海南省五指山市水满乡",
+      "type": "单簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "黎族",
+      "instrument": "黎族利咧、㗑、鼻箫",
+      "performer": "黄照雄",
+      "date": "20260819"
+    }
+  ],
+  "county": [
+    {
+      "region": "云南省红河州绿春县",
+      "type": "单簧管气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "梅都（拉祜族）、葫芦笙（彝族）、梅拔（哈尼族）、得那菲力（彝族）、迭姆迭列（哈尼族）、期居莱奥（哈尼族）",
+      "performer": "李忠德",
+      "date": "20170813"
+    },
+    {
+      "region": "云南省曲靖市罗平县城",
+      "type": "哨咀类边棱音气鸣乐器、复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "姊妹箫、唢呐",
+      "performer": "陈自清",
+      "date": "20200112"
+    },
+    {
+      "region": "广西百色市隆林县城",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "葫芦笛",
+      "performer": "梁文礼",
+      "date": "20200115"
+    },
+    {
+      "region": "贵州省黔西南州贞丰县城",
+      "type": "唇管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "长号",
+      "performer": "黄朝忠",
+      "date": "20200117"
+    },
+    {
+      "region": "云南省文山州丘北县城",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "壮族",
+      "instrument": "虫壳巴乌",
+      "performer": "何绍金、李兴荣",
+      "date": "20200728"
+    },
+    {
+      "region": "广西柳州市三江县城",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗笛",
+      "performer": "胡汉文",
+      "date": "20200808"
+    },
+    {
+      "region": "广西柳州市三江县",
+      "type": "哨咀类边棱音气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "侗笛、芦笙",
+      "performer": "张海",
+      "date": "20200809"
+    },
+    {
+      "region": "湖南省怀化市通道县城",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "侗族",
+      "instrument": "芦笙",
+      "performer": "杨春格、杨枝儒",
+      "date": "20200810"
+    },
+    {
+      "region": "广西百色市那坡县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "李元红",
+      "date": "20200903"
+    },
+    {
+      "region": "云南省德宏州陇川县城",
+      "type": "哨咀类边棱音气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "景颇族",
+      "instrument": "勒绒、吐良",
+      "performer": "鲍勒况",
+      "date": "20210119"
+    },
+    {
+      "region": "重庆市黔江区图书馆",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "杨再清",
+      "date": "20210808"
+    },
+    {
+      "region": "云南省丽江市永胜县",
+      "type": "拨奏类体鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "口弦等",
+      "performer": "石头",
+      "date": "20210127"
+    },
+    {
+      "region": "云南省西双版纳州勐腊县",
+      "type": "棒体击奏体鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "布朗族（克木人）",
+      "instrument": "道叨、道",
+      "performer": "咪罕万",
+      "date": "20210220"
+    },
+    {
+      "region": "云南省临沧市双江县城",
+      "type": "自由簧管气鸣乐器、单簧类簧管气鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "拉祜族",
+      "instrument": "葫芦笙、列别、列都、迪古里拉",
+      "performer": "文发忠",
+      "date": "20210223"
+    },
+    {
+      "region": "四川省宜宾市兴文县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "杨培",
+      "date": "20210731"
+    },
+    {
+      "region": "重庆市酉阳县城",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "白现贵",
+      "date": "20210809"
+    },
+    {
+      "region": "湖南省湘西州龙山县城",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "田隆信",
+      "date": "20220118"
+    },
+    {
+      "region": "湖北省恩施州来凤县城",
+      "type": "单簧管气鸣乐器",
+      "ethnicity": "土家族",
+      "instrument": "咚咚喹",
+      "performer": "唐洪祥",
+      "date": "20220119"
+    },
+    {
+      "region": "云南省大理州巍山县",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "小闷笛",
+      "performer": "字汝民",
+      "date": "20220208"
+    },
+    {
+      "region": "云南省大理州巍山县",
+      "type": "咀腔体类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "呼突突",
+      "performer": "字汝民",
+      "date": "20220214"
+    },
+    {
+      "region": "贵州省贵阳市花溪区夜郎谷",
+      "type": "自由簧管气鸣乐器、哨咀类边棱音气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙、夜箫",
+      "performer": "张天雷",
+      "date": "20220717"
+    },
+    {
+      "region": "贵州省黔东南州雷山县城",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙、芒筒",
+      "performer": "余晓平",
+      "date": "20220723"
+    },
+    {
+      "region": "贵州省黔东南州丹寨县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "余世成",
+      "date": "20220726"
+    },
+    {
+      "region": "云南省昭通市威信县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "西部芦笙",
+      "performer": "熊永忠、熊伟",
+      "date": "20220730"
+    },
+    {
+      "region": "四川省凉山州布拖县文化馆",
+      "type": "拨奏类体鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "口弦、克些觉儿",
+      "performer": "吉使日黑",
+      "date": "20220806"
+    },
+    {
+      "region": "四川省凉山州美姑县城",
+      "type": "拨奏类体鸣乐器、吹口类边棱音气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "口弦、克些觉儿",
+      "performer": "吉则达机、俄木吾果",
+      "date": "20220807"
+    },
+    {
+      "region": "云南省普洱市镇沅县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "石凤鸣",
+      "date": "20230219"
+    },
+    {
+      "region": "云南省迪庆州维西县",
+      "type": "板面类弓擦弦鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "笛子、吉资",
+      "performer": "李琥",
+      "date": "20230712"
+    },
+    {
+      "region": "四川省甘孜州巴塘县",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "王扎西",
+      "date": "20230722"
+    },
+    {
+      "region": "西藏日喀则市定日县",
+      "type": "",
+      "ethnicity": "藏族",
+      "instrument": "洛谐",
+      "performer": "欧珠",
+      "date": "20230803"
+    },
+    {
+      "region": "西藏日喀则市昂仁县",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "三弦毕旺",
+      "performer": "罗布",
+      "date": "20230804"
+    },
+    {
+      "region": "云南省昆明市禄劝县城",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "傣族葫芦丝",
+      "performer": "唐骏",
+      "date": "20230818"
+    },
+    {
+      "region": "云南省昆明市禄劝县城",
+      "type": "单簧管气鸣乐器、自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "嘀噜、拉线口弦、三片口弦",
+      "performer": "张明学",
+      "date": "20230819"
+    },
+    {
+      "region": "云南省昆明市禄劝县城",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "笛哩突",
+      "performer": "张明学",
+      "date": "20230822"
+    },
+    {
+      "region": "云南省迪庆州德钦县",
+      "type": "膜面类弓擦弦鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "哈尼族",
+      "instrument": "藏族弦子",
+      "performer": "李铁",
+      "date": "20230912"
+    },
+    {
+      "region": "湖南省衡阳市蒸湘区文旅局",
+      "type": "弓拉、弹拨、击弦弦鸣乐器、互击体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "衡阳丝弦",
+      "performer": "",
+      "date": "20240202"
+    },
+    {
+      "region": "湖南省怀化市辰溪县文化馆",
+      "type": "弓拉、弹拨、击弦弦鸣乐器、互击体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "辰溪丝弦",
+      "performer": "",
+      "date": "20240204"
+    },
+    {
+      "region": "缅甸第二特区佤邦勐冒县栋玛区",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "小三弦",
+      "performer": "鲍俄嘎",
+      "date": "20240212"
+    },
+    {
+      "region": "云南省丽江市玉龙纳西族自治县",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "藏族弦子",
+      "performer": "陈四才",
+      "date": "20240713"
+    },
+    {
+      "region": "新疆阿勒泰市布尔津县",
+      "type": "吹孔类边棱音气鸣乐器",
+      "ethnicity": "哈萨克族",
+      "instrument": "斯布斯额",
+      "performer": "叶尔扎提",
+      "date": "20240723"
+    },
+    {
+      "region": "河南省郑州市中原区郑州大学音乐考古研究院",
+      "type": "体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "编钟、编磬测音",
+      "performer": "马国伟",
+      "date": "20240727"
+    },
+    {
+      "region": "河南省焦作市武陟县",
+      "type": "腔体类边棱音气鸣乐器、无簧横吹管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "黄河泥埙、黄河泥篪",
+      "performer": "王建",
+      "date": "20240802"
+    },
+    {
+      "region": "河南省开封市尉氏县",
+      "type": "复合簧类簧管气鸣乐器、自由簧管气鸣乐器、弓拉弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐、大小塌搦子、闷子、笙、挫子",
+      "performer": "翟土成",
+      "date": "20240805"
+    },
+    {
+      "region": "山东省菏泽市曹县",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "刘金亮、刘坤",
+      "date": "20240808"
+    },
+    {
+      "region": "云南省迪庆州德钦县",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "藏族弦子",
+      "performer": "定主培楚",
+      "date": "20241015"
+    },
+    {
+      "region": "云南省昆明市西山区云南文化职业艺术学院",
+      "type": "弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "彝族四弦",
+      "performer": "李官印",
+      "date": "20241026"
+    },
+    {
+      "region": "云南省昆明市呈贡区云南师范大学乐器陈列馆",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "苗族芦笙",
+      "performer": "韩成明",
+      "date": "20241029"
+    },
+    {
+      "region": "云南省红河州石屏县文化馆",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族四弦",
+      "performer": "罗继德",
+      "date": "20241104"
+    },
+    {
+      "region": "云南省红河州石屏县宝秀环线西",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族四弦",
+      "performer": "李德福",
+      "date": "20241104"
+    },
+    {
+      "region": "云南省红河州石屏县李怀秀李怀福非物质文化遗产传习所",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族四弦",
+      "performer": "李永华",
+      "date": "20241105"
+    },
+    {
+      "region": "云南省红河州石屏县东城集贸市场环城东路东",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族四弦",
+      "performer": "许国勇",
+      "date": "20241105"
+    },
+    {
+      "region": "云南省玉溪市新平县",
+      "type": "双簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "唢呐",
+      "performer": "黄学才",
+      "date": "20241114"
+    },
+    {
+      "region": "云南省玉溪市峨山县",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "四弦",
+      "performer": "徐宝安",
+      "date": "20241115"
+    },
+    {
+      "region": "云南省玉溪市元江县",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "四弦、二胡、三弦",
+      "performer": "张留昌",
+      "date": "20241117"
+    },
+    {
+      "region": "云南省玉溪市元江县",
+      "type": "弦鸣乐器、",
+      "ethnicity": "彝族",
+      "instrument": "四弦、列万托、菲力",
+      "performer": "普有来",
+      "date": "20241117"
+    },
+    {
+      "region": "内蒙古自治区呼和浩特市赛罕区",
+      "type": "弦鸣乐器（费斗类颈杆型竖置式弓弦擦奏乐器）",
+      "ethnicity": "蒙古族",
+      "instrument": "苏恒胡尔",
+      "performer": "德吉",
+      "date": "20250401"
+    },
+    {
+      "region": "云南省昆明市呈贡区云南师范大学乐器陈列馆",
+      "type": "",
+      "ethnicity": "",
+      "instrument": "",
+      "performer": "",
+      "date": "20250625"
+    },
+    {
+      "region": "云南省普洱市西盟佤族自治县",
+      "type": "弦鸣乐器（费斗类颈杆型横置式弓弦擦奏乐器）",
+      "ethnicity": "佤族",
+      "instrument": "独弦琴",
+      "performer": "岩兵",
+      "date": "20250629"
+    },
+    {
+      "region": "云南省昆明市官渡区九歌寨餐厅",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "韩成明",
+      "date": "20250714"
+    },
+    {
+      "region": "云南省红河州红河县",
+      "type": "弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "小三弦",
+      "performer": "吴志明",
+      "date": "20250826"
+    },
+    {
+      "region": "云南省红河哈尼族彝族自治州红河县",
+      "type": "弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "哈尼族小三弦",
+      "performer": "杨明昌",
+      "date": "20250828"
+    },
+    {
+      "region": "甘肃省甘南藏族自治州玛曲县",
+      "type": "弦鸣乐器（费斗类颈杆型竖置式弓弦擦奏乐器）",
+      "ethnicity": "藏族",
+      "instrument": "独弦牛角胡",
+      "performer": "和平",
+      "date": "20251002"
+    },
+    {
+      "region": "云南省玉溪市新平县",
+      "type": "复合簧类簧管气鸣乐器、击奏膜鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "唢呐、鼓",
+      "performer": "丧葬打歌",
+      "date": "20251214"
+    },
+    {
+      "region": "贵州省黔南州三都县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "水族",
+      "instrument": "芦笙",
+      "performer": "韦良朝",
+      "date": "20260803"
+    },
+    {
+      "region": "贵州省黔西南州晴隆县",
+      "type": "",
+      "ethnicity": "苗族",
+      "instrument": "捂笙",
+      "performer": "杨虎兴、杨明久",
+      "date": "20260825"
+    },
+    {
+      "region": "广西省百色市隆林县",
+      "type": "板面类手拨弦鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "月琴",
+      "performer": "杨金玉",
+      "date": "20260826"
+    },
+    {
+      "region": "云南省文山州广南县",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙、彝族葫芦笙",
+      "performer": "张洪林",
+      "date": "20260829"
+    },
+    {
+      "region": "云南省玉溪市新平县",
+      "type": "复合簧类簧管气鸣乐器、自由簧管气鸣乐器、击奏膜鸣乐器、互击体鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族唢呐、大号、鼓、镲、铓",
+      "performer": "黄学才（鼓吹乐班）",
+      "date": "20261004"
+    },
+    {
+      "region": "云南省曲靖市罗平县",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "姊妹箫",
+      "performer": "陈自清",
+      "date": "20200112"
+    },
+    {
+      "region": "云南省曲靖市罗平县",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "布依族姊妹箫",
+      "performer": "谭良举",
+      "date": "20200113"
+    },
+    {
+      "region": "贵州省黔西南州贞丰县",
+      "type": "唇管气鸣乐器",
+      "ethnicity": "布依族",
+      "instrument": "长号",
+      "performer": "黄朝忠",
+      "date": "20200117"
+    }
+  ],
+  "city": [
+    {
+      "region": "云南省文山州文山市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "芦笙",
+      "performer": "古朝阳",
+      "date": "20170803"
+    },
+    {
+      "region": "云南省怒江州泸水市",
+      "type": "哨咀类边棱音气鸣乐器",
+      "ethnicity": "怒族",
+      "instrument": "独独丽、同心笛",
+      "performer": "格第荣",
+      "date": "20210123"
+    },
+    {
+      "region": "云南省丽江市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "傈僳族",
+      "instrument": "葫芦笙",
+      "performer": "朱国龙",
+      "date": "20210128"
+    },
+    {
+      "region": "云南省丽江市",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "纳西族",
+      "instrument": "波伯",
+      "performer": "和立伟",
+      "date": "20210129"
+    },
+    {
+      "region": "云南省丽江市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族（他留人）",
+      "instrument": "葫芦笙",
+      "performer": "兰新平",
+      "date": "20210130"
+    },
+    {
+      "region": "云南省临沧市城区",
+      "type": "吹口类边棱音气鸣乐器",
+      "ethnicity": "佤族",
+      "instrument": "沃",
+      "performer": "肖军东",
+      "date": "20210224"
+    },
+    {
+      "region": "四川省凉山州西昌市",
+      "type": "吹口类边棱音气鸣乐器、单簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "克些觉儿、马布",
+      "performer": "阿洛克古",
+      "date": "20210722"
+    },
+    {
+      "region": "湖南省湘西州吉首市",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "竹唢呐",
+      "performer": "杨昌平",
+      "date": "20220121"
+    },
+    {
+      "region": "云南省大理市",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "白族",
+      "instrument": "唢呐",
+      "performer": "张亚辉、李义清",
+      "date": "20220217"
+    },
+    {
+      "region": "四川省凉山州西昌市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "葫芦笙",
+      "performer": "吉觉尔坡",
+      "date": "20220809"
+    },
+    {
+      "region": "四川省凉山州西昌市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "苗族",
+      "instrument": "葫芦笙",
+      "performer": "罗侯兵",
+      "date": "20220809"
+    },
+    {
+      "region": "辽宁省大连市瓦房店市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐传承谱系及掌握曲目、乐器构造、乐社及乐人基本情况、常用乐调",
+      "performer": "宋喜平、金丰茂",
+      "date": "20230501"
+    },
+    {
+      "region": "云南省迪庆州香格里拉市",
+      "type": "自由簧管气鸣乐器",
+      "ethnicity": "纳西族",
+      "instrument": "葫芦笙",
+      "performer": "和玉光、和耀华",
+      "date": "20230714"
+    },
+    {
+      "region": "云南省迪庆州香格里拉市",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "肖松",
+      "date": "20230714"
+    },
+    {
+      "region": "云南省迪庆州香格里拉市",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "藏族婚礼弦子歌舞",
+      "date": "20230716"
+    },
+    {
+      "region": "西藏昌都市",
+      "type": "膜面类弓擦弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "弦子",
+      "performer": "杨培",
+      "date": "20230724"
+    },
+    {
+      "region": "西藏拉萨市",
+      "type": "膜面类手拨弦鸣乐器",
+      "ethnicity": "藏族",
+      "instrument": "阿里扎念",
+      "performer": "格玛扎西群觉",
+      "date": "20230807"
+    },
+    {
+      "region": "湖南省浏阳市",
+      "type": "弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "浏阳弹词",
+      "performer": "奚杰",
+      "date": "20240201"
+    },
+    {
+      "region": "湖南省邵阳市武冈市",
+      "type": "弓拉、弹拨、击弦弦鸣乐器、互击体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "武冈丝弦",
+      "performer": "邓子鹤",
+      "date": "20240203"
+    },
+    {
+      "region": "湖南省常德市",
+      "type": "弓拉、弹拨、击弦弦鸣乐器、互击体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "常德丝弦",
+      "performer": "张兰",
+      "date": "20240204"
+    },
+    {
+      "region": "湖南省张家界市文化馆",
+      "type": "弓拉、弹拨、击弦弦鸣乐器、互击体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "张家界丝弦戏",
+      "performer": "周志家",
+      "date": "20240205"
+    },
+    {
+      "region": "新疆阿勒泰市",
+      "type": "吹孔类边棱音气鸣乐器、板面类手拨弦鸣乐器、哨咀类边棱音气鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "哈萨克族",
+      "instrument": "斯布斯额、冬不拉、杰特根、陶笛、口弦",
+      "performer": "孔署阿克",
+      "date": "20240724"
+    },
+    {
+      "region": "新疆阿勒泰市",
+      "type": "吹孔类边棱音气鸣乐器、板面类手拨弦鸣乐器、拨奏类体鸣乐器",
+      "ethnicity": "哈萨克族",
+      "instrument": "斯布斯额、冬不拉、口弦",
+      "performer": "胡尔曼别克",
+      "date": "20240725"
+    },
+    {
+      "region": "河南省洛阳市",
+      "type": "气鸣乐器、弦鸣乐器、体鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "洛阳海神乐",
+      "performer": "郭红运",
+      "date": "20240731"
+    },
+    {
+      "region": "河南省焦作市沁阳市",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐",
+      "performer": "李金海",
+      "date": "20240802"
+    },
+    {
+      "region": "山东省德州市乐陵市",
+      "type": "复合簧类簧管气鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "唢呐乐",
+      "performer": "刘红芳",
+      "date": "20240816"
+    },
+    {
+      "region": "云南省红河州蒙自市西城郦景",
+      "type": "弦鸣乐器",
+      "ethnicity": "彝族",
+      "instrument": "彝族四弦",
+      "performer": "李敬友",
+      "date": "20241221"
+    },
+    {
+      "region": "广西省桂林市",
+      "type": "弓拉弦鸣乐器",
+      "ethnicity": "汉族",
+      "instrument": "天葫芦琴、地葫芦琴等",
+      "performer": "周泽江",
+      "date": "20260810"
+    }
+  ]
+}

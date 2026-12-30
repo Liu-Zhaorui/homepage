@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>西南少数民族乐器数据库</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <!-- 背景音乐 -->
+  <audio id="bgm" src="assets/bgm.mp3" loop preload="auto"></audio>
+  <button id="bgmToggle" class="bgm-toggle" aria-label="播放/暂停背景音乐">
+    <span class="bgm-icon bgm-icon-pause">
+      <span></span><span></span>
+    </span>
+    <span class="bgm-icon bgm-icon-play">
+      <svg viewBox="0 0 12 12" width="10" height="10"><path d="M3 1.5v9l7-4.5z" fill="currentColor"/></svg>
+    </span>
+  </button>
+
+  <button id="navToggle" class="nav-toggle" aria-label="菜单">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div id="navOverlay" class="nav-overlay">
+    <nav class="nav-menu">
+      <a href="resource.html">资源</a>
+      <a href="instruments.html">乐器名片</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <h1>西南少数民族乐器数字文化遗产平台</h1>
+      <p class="hero-sub">Southwest Ethnic Musical Instruments Digital Cultural Heritage Platform</p>
+      <a class="enter-btn" href="resource.html">进入</a>
+    </div>
+  </main>
+
+  <script src="js/bgm.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/color.js"></script>
+</body>
+</html>

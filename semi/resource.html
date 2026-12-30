@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资源 | 西南少数民族乐器数据库</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="resource-page">
+  <!-- 背景音乐 -->
+  <audio id="bgm" src="assets/bgm.mp3" loop preload="auto"></audio>
+  <button id="bgmToggle" class="bgm-toggle" aria-label="播放/暂停背景音乐">
+    <span class="bgm-icon bgm-icon-pause">
+      <span></span><span></span>
+    </span>
+    <span class="bgm-icon bgm-icon-play">
+      <svg viewBox="0 0 12 12" width="10" height="10"><path d="M3 1.5v9l7-4.5z" fill="currentColor"/></svg>
+    </span>
+  </button>
+
+  <button id="navToggle" class="nav-toggle" aria-label="菜单">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div id="navOverlay" class="nav-overlay">
+    <nav class="nav-menu">
+      <a href="resource.html">资源</a>
+      <a href="instruments.html">乐器名片</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+
+  <main class="resource-main">
+    <div class="resource-head">
+      <h2>资源</h2>
+      <div class="search-box">
+        <input id="resourceSearch" type="text" placeholder="输入关键词检索地区、乐器、民族、采录对象……" autocomplete="off">
+        <button class="clear-btn" type="button" aria-label="清除">×</button>
+      </div>
+    </div>
+
+    <div class="resource-tabs" id="resourceTabs">
+      <button class="tab active" data-sheet="village">村级及具体点位</button>
+      <button class="tab" data-sheet="township">乡镇级</button>
+      <button class="tab" data-sheet="county">县区级</button>
+      <button class="tab" data-sheet="city">市级及州市</button>
+    </div>
+
+    <div class="table-wrap">
+      <table class="resource-table">
+        <thead>
+          <tr>
+            <th>地区</th>
+            <th>乐器类型</th>
+            <th>民族</th>
+            <th>乐器名称</th>
+            <th>采录对象</th>
+            <th>采录时间</th>
+          </tr>
+        </thead>
+        <tbody id="resourceTbody">
+          <tr><td colspan="6" class="empty">数据加载中……</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  
+  <script src="js/bgm.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/color.js"></script>
+  <script src="js/resource.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 | 西南少数民族乐器数据库</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+  <!-- 背景音乐 -->
+  <audio id="bgm" src="assets/bgm.mp3" loop preload="auto"></audio>
+  <button id="bgmToggle" class="bgm-toggle" aria-label="播放/暂停背景音乐">
+    <span class="bgm-icon bgm-icon-pause">
+      <span></span><span></span>
+    </span>
+    <span class="bgm-icon bgm-icon-play">
+      <svg viewBox="0 0 12 12" width="10" height="10"><path d="M3 1.5v9l7-4.5z" fill="currentColor"/></svg>
+    </span>
+  </button>
+
+  <button id="navToggle" class="nav-toggle" aria-label="菜单">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div id="navOverlay" class="nav-overlay">
+    <nav class="nav-menu">
+      <a href="resource.html">资源</a>
+      <a href="instruments.html">乐器名片</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+
+  <main class="about-main">
+    <h2>关于</h2>
+    <p>“西南少数民族乐器数据库”以中国西南地区少数民族乐器田野采录资料为基础，整合乐器名称、乐器类型、民族、采录对象、采录时间与地点等信息，并以乐器实物图片与演奏视频二维码为补充，呈现西南少数民族乐器的形制、制作与使用场景。</p>
+    <p>数据库内容持续更新，资源页按“村级及具体点位、乡镇级、县区级、市级及州市”四级田野点进行汇总展示；乐器名片页以半圆形转盘方式展示乐器实物图片，支持关键词检索、定位与逐张浏览。</p>
+    <p>本项目仅用于学术研究与教学展示。如需引用或补充资料，请联系项目组。</p>
+  </main>
+
+  <script src="js/bgm.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/color.js"></script>
+</body>
+</html>
